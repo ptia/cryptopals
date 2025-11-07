@@ -1,0 +1,26 @@
+[package]
+name = "cryptopals"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+num-bigint = { git = "https://github.com/divergentdave/num-bigint", rev = "9e323272ace0d7f22af0e0a440aaa008f29a4cda", version = "0.5.0-pre", features = [
+  "rand",
+  "serde",
+] }
+anyhow = "1.0.98"
+base64 = "0.22.1"
+counter = "0.6.0"
+enum_ext = { version = "0.4.1", features = ["random"] }
+itertools = "0.14.0"
+lazy_static = "1.5.0"
+num-traits = "0.2.19"
+openssl = { version = "0.10.73", features = ["vendored"] }
+rand = "0.9.2"
+serde = { version = "1.0.219", features = ["derive", "rc"] }
+serde_urlencoded = "0.7.1"
+thiserror = "2.0.12"
+bincode = { version = "2.0.1", features = ["serde"] }
+num-integer = "0.1.46"
+crypto-bigint = { version = "0.6.1", features = ["serde"] }
+crypto-primes = "0.6.2"
